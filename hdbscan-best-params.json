@@ -1,0 +1,22 @@
+{
+  "trial": 148,
+  "seed": 42,
+  "score_metric": "ari",
+  "score": 0.6037046785652799,
+  "metrics": {
+    "ari": 0.6037046785652799,
+    "nmi": 0.7626045289001413,
+    "homogeneity": 0.7634963880951277,
+    "completeness": 0.7642987524695404,
+    "grouped_coverage": 0.8424104189131538
+  },
+  "params": {
+    "algorithm": "agglomerative",
+    "color_weight": 1.3445631686064785,
+    "dino_weight": 0.5390220519341078,
+    "spatial_weight": 0.08046334628923235,
+    "min_group_size": 4,
+    "min_samples": null,
+    "distance_threshold": 0.4293505762761435
+  }
+}

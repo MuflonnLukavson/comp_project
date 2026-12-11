@@ -1,0 +1,9 @@
+image,method,route_labeled_holds,routes,grouped_coverage,ari,nmi,homogeneity,completeness
+0003.jpg,"DINOv2 + HSV color + spatial distance (eps=0.3, color=1, dino=0.5, spatial=0.7, min_samples=4)",6,2,0.0,0.0,0.0,0.0,1.0
+0074.jpg,"DINOv2 + HSV color + spatial distance (eps=0.3, color=1, dino=0.5, spatial=0.7, min_samples=4)",217,17,0.9769585253456221,0.22079574891285392,0.5616718329755398,0.4518876613866718,0.7419175151358289
+0075.jpg,"DINOv2 + HSV color + spatial distance (eps=0.3, color=1, dino=0.5, spatial=0.7, min_samples=4)",58,8,0.7758620689655172,0.15617764681119764,0.39436819284553987,0.2510558047833157,0.9189278291784236
+0457.jpg,"DINOv2 + HSV color + spatial distance (eps=0.3, color=1, dino=0.5, spatial=0.7, min_samples=4)",72,7,0.7916666666666666,0.4207344345224325,0.6097228295578561,0.531507975928442,0.7149293273456608
+0502.jpg,"DINOv2 + HSV color + spatial distance (eps=0.3, color=1, dino=0.5, spatial=0.7, min_samples=4)",68,11,0.8970588235294118,0.07721779451925367,0.3006036062623114,0.18501319144798098,0.8011150698977448
+0518.jpg,"DINOv2 + HSV color + spatial distance (eps=0.3, color=1, dino=0.5, spatial=0.7, min_samples=4)",43,8,0.6744186046511628,0.1642891335567257,0.40578649352322266,0.26693827190223024,0.8456546398765912
+0530.jpg,"DINOv2 + HSV color + spatial distance (eps=0.3, color=1, dino=0.5, spatial=0.7, min_samples=4)",52,5,0.9807692307692307,0.006599175103112111,0.044657541121177514,0.023684657875860764,0.39003926473789763
+0917.jpg,"DINOv2 + HSV color + spatial distance (eps=0.3, color=1, dino=0.5, spatial=0.7, min_samples=4)",71,10,0.7323943661971831,0.4545273135445248,0.6932428689974207,0.6516612422671967,0.7404927122603667

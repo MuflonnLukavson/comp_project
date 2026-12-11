@@ -1,0 +1,10 @@
+## Hold detection video
+python demo1/holds_demo.py 
+
+
+## routes segmentation video
+python demo1/routes_demo.py my_dataset/9IJ70QjQ.mp4
+
+
+## Reachability video
+python demo1/reachability_demo.py my_dataset/rxKNp__H.mp4

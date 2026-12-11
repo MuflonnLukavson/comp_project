@@ -1,0 +1,29 @@
+{
+  "trial": 48,
+  "seed": 42,
+  "dinov2_model": "dinov2_vits14",
+  "score_metric": "ari",
+  "score": 0.5652196380276804,
+  "metrics": {
+    "ari": 0.5652196380276804,
+    "nmi": 0.7269257210033016,
+    "homogeneity": 0.7006626297667393,
+    "completeness": 0.761057083979497,
+    "grouped_coverage": 0.988389001317991
+  },
+  "params": {
+    "algorithm": "agglomerative",
+    "color_weight": 1.9215578065489007,
+    "dino_weight": 0.0,
+    "spatial_weight": 0.3716499219614464,
+    "min_group_size": 3,
+    "min_samples": null,
+    "distance_threshold": 0.5726487875228632
+  },
+  "timing": {
+    "trial_seconds": 0.027953032000368694,
+    "mean_seconds_per_image": 0.0034941290000460867,
+    "model_load_seconds": 1.5638405839999905,
+    "preparation_seconds": 2.7692987740001627
+  }
+}

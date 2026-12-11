@@ -1,0 +1,5 @@
+path: /home/lucky/ru_erasmus/comp/project/people_finetune_dataset
+train: images/train
+val: images/val
+names:
+  0: climbing holds
